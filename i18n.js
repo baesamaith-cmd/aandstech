@@ -1,4 +1,11 @@
 const translations = [
+['창고 로봇','Warehouse robots','倉庫ロボット'],
+['입고, 이동, 피킹 등 반복 작업을 로봇이 맡아 작업자의 부담을 줄이고 처리 속도를 높입니다.','Robots take on repetitive receiving, transport and picking tasks, reducing the burden on workers and improving throughput.','入庫、搬送、ピッキングなどの反復作業をロボットが担い、作業者の負担を軽減し処理速度を高めます。'],
+['자율이동로봇(AMR)은 센서로 주변을 인식해 장애물을 피하며 스스로 최적 경로를 찾아 이동합니다.','Autonomous mobile robots (AMRs) use sensors to perceive their surroundings, avoid obstacles and navigate an optimal route.','自律移動ロボット（AMR）はセンサーで周囲を認識し、障害物を避けながら最適な経路を自ら選んで移動します。'],
+['군집 지능·AS/RS','Swarm intelligence · AS/RS','群知能・AS/RS'],
+['다수의 로봇이 협력하는 군집 지능과 자동 창고 시스템(AS/RS)으로 공간 활용과 운영 효율을 극대화합니다.','Swarm intelligence enables multiple robots to cooperate, while automated storage and retrieval systems (AS/RS) improve space utilization and operational efficiency.','複数のロボットが協力する群知能と自動倉庫システム（AS/RS）により、空間活用と運用効率を高めます。'],
+['실내 운반','Indoor transport','屋内搬送'],['인계 지점','Transfer point','引き渡し地点'],['실외 견인','Outdoor towing','屋外けん引'],['데이터센터 설비 점검','Data center equipment inspection','データセンター設備点検'],
+['AANDS TECH는 한국을 기반으로 실내 로보틱스, 실외 자율주행, 지능형 플릿 오케스트레이션을 연결하는 아시아·태평양 허브입니다. Physical AI로 하드웨어와 지능을 잇고, 물류·제조 현장의 로봇을 하나의 운영 체계로 연결합니다.','Based in Korea, AANDS TECH is an Asia-Pacific hub connecting indoor robotics, outdoor autonomous driving and intelligent fleet orchestration. Physical AI bridges hardware and intelligence, bringing robots in logistics and manufacturing into a unified operating system.','AANDS TECHは韓国を拠点に、屋内ロボティクス、屋外自律走行、インテリジェントなフリート管理をつなぐアジア太平洋地域のハブです。Physical AIでハードウェアと知能を結び、物流・製造現場のロボットを一つの運用システムにつなぎます。'],
 ['로봇이 연결하는 물류 현장','Robotics connecting logistics operations','ロボットがつなぐ物流現場'],
 ['회사 소개','About','会社紹介'],['솔루션','Solutions','ソリューション'],['제품','Products','製品'],['기술','Technology','技術'],['문의하기 ↗','Contact ↗','お問い合わせ ↗'],['문의하기','Contact','お問い合わせ'],['솔루션 살펴보기','Explore solutions','ソリューションを見る'],
 ['온디바이스 AI 기반 자율주행 시스템','On-device AI-based autonomous navigation systems','オンデバイスAIを活用した自律走行システム'],['현장 환경을 인지하고 판단해 로봇의 동작으로 연결하는 기술','Technology that perceives and interprets the operating environment and translates it into robot actions','現場環境を認識・判断し、ロボットの動作につなげる技術'],['자재 운반부터 공정 간 인계까지 연결하는 물류 자동화','Logistics automation connecting material transport and transfers between processes','資材搬送から工程間の受け渡しまでをつなぐ物流自動化'],
